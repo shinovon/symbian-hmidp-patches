@@ -20,7 +20,7 @@ Copyright (c) 2026 Arman Jussupgaliyev
 #define sizeof_Runtime_vtable 64
 #endif
 
-_LIT(KApiVersion, "1.1");
+_LIT(KApiVersion, "1.2");
 
 _LIT(KIsAppInstalledPrefix, "cc.nnproject.symbianext.isAppInstalled:");
 _LIT(KGetInstalledSisVersionPrefix, "cc.nnproject.symbianext.getInstalledSisVersion:");

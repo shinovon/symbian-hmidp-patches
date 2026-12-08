@@ -2,7 +2,7 @@
 
 ### `cc.nnproject.symbianext.version`
 
-Returns version of the extension
+Returns version of the extension, current is `1.2`
 
 Example:
 ```
@@ -42,6 +42,8 @@ if (s != null && !s.equals("false")) {
 Resets backlight timeout
 
 Returns `true`
+
+Available since 1.2
 
 ---
 
