@@ -37,6 +37,14 @@ if (s != null && !s.equals("false")) {
 
 ---
 
+### `cc.nnproject.symbianext.resetUserInactivityTime`
+
+Resets backlight timeout
+
+Returns `true`
+
+---
+
 
 ## Java applications
 

@@ -190,6 +190,11 @@ static HBufC* CheckTlsL() {
 	return res;
 }
 
+static HBufC* ResetUserInactivityTimeL() {
+	User::ResetInactivityTime();
+	return BoolToStringL(ETrue);
+}
+
 static HBufC* IsAppInstalledL(TDesC* aProperty) {
 	if ((TUint32)aProperty->Length() <= KIsAppInstalledPrefix.iTypeLength) return NULL;
 	
@@ -499,6 +504,10 @@ HBufC* GetDynamicProperty(void* aThis, TDesC* aProperty) {
 	}
 	if (!aProperty->Compare(_L("cc.nnproject.symbianext.checkTLS12"))) {
 		TRAP_IGNORE(res = CheckTlsL());
+		return res;
+	}
+	if (!aProperty->Compare(_L("cc.nnproject.symbianext.resetUserInactivityTime"))) {
+		TRAP_IGNORE(res = ResetUserInactivityTimeL());
 		return res;
 	}
 	if (aProperty->Find(KIsAppInstalledPrefix) == 0) {

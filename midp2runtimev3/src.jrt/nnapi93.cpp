@@ -38,6 +38,13 @@ JNIEXPORT jint JNICALL Java_cc_nnproject_symbianext_PropertyExtensions__1checkTL
 	return res;
 }
 
+JNIEXPORT jint JNICALL Java_cc_nnproject_symbianext_PropertyExtensions__1resetUserInactivityTime
+	(JNIEnv *aEnv, jclass)
+{
+	User::ResetInactivityTime();
+	return 0;
+}
+
 JNIEXPORT jint JNICALL Java_cc_nnproject_symbianext_PropertyExtensions__1isAppInstalled
 	(JNIEnv *, jclass, jint aUid)
 {

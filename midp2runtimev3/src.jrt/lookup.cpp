@@ -18,6 +18,7 @@ const FuncTable funcTable[] = {
    { "Java_cc_nnproject_symbianext_PropertyExtensions__1isAppRunning", (unsigned int) Java_cc_nnproject_symbianext_PropertyExtensions__1isAppRunning},
    { "Java_cc_nnproject_symbianext_PropertyExtensions__1launchApp", (unsigned int) Java_cc_nnproject_symbianext_PropertyExtensions__1launchApp},
    { "Java_cc_nnproject_symbianext_PropertyExtensions__1launchMidlet", (unsigned int) Java_cc_nnproject_symbianext_PropertyExtensions__1launchMidlet},
+   { "Java_cc_nnproject_symbianext_PropertyExtensions__1resetUserInactivityTime", (unsigned int) Java_cc_nnproject_symbianext_PropertyExtensions__1resetUserInactivityTime},
    { "Java_cc_nnproject_symbianext_PropertyExtensions__1setGlobalData", (unsigned int) Java_cc_nnproject_symbianext_PropertyExtensions__1setGlobalData}
 };
 

@@ -21,6 +21,10 @@ public class PropertyExtensions {
 			if ("cc.nnproject.symbianext.checkTLS12".equals(property)) {
 				return _checkTLS12() == 1 ? "mbedtls" : "false";
 			}
+			if ("cc.nnproject.symbianext.resetUserInactivityTime".equals(property)) {
+				_resetUserInactivityTime();
+				return "true";
+			}
 			if (property.startsWith("cc.nnproject.symbianext.isAppInstalled:")) {
 				String[] params = parseParams(property, 1, 1);
 				if (params == null) return null;
@@ -183,6 +187,7 @@ public class PropertyExtensions {
 	}
 	
 	private static native int _checkTLS12();
+	private static native int _resetUserInactivityTime();
 	
 	private static native int _isAppInstalled(int uid);
 	private static native int _isAppRunning(int uid);
