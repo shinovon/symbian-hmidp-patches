@@ -75,10 +75,10 @@ static HBufC* GetVariantL() {
 #ifdef EKA2
 #ifdef UIQ
 	res->Des().Append(_L("hmidpuiq3"));
-#else
+#else // not UIQ
 	res->Des().Append(_L("hmidps60v3"));
 #endif
-#else
+#else // not EKA2
 	res->Des().Append(_L("hmidps60v2"));
 #endif
 	return res;

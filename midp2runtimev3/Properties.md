@@ -41,9 +41,9 @@ if (s != null && !s.equals("false")) {
 
 Resets backlight timeout
 
-Returns `true`
-
 Available since 1.2
+
+Returns `true`
 
 ---
 
@@ -249,6 +249,8 @@ See example in bringAppToForeground below.
 ### `cc.nnproject.symbianext.bringAppToForeground:<uid>[;<message>;<data>]`
 
 Brings application to foreground if it is running, optionally sends a message.
+
+Available since 1.1
 
 Parameters:
 - uid: Application UID (decimal, or hexadecimal with 0x)

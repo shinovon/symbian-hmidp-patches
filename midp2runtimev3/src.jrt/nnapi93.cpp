@@ -39,7 +39,7 @@ JNIEXPORT jint JNICALL Java_cc_nnproject_symbianext_PropertyExtensions__1checkTL
 }
 
 JNIEXPORT jint JNICALL Java_cc_nnproject_symbianext_PropertyExtensions__1resetUserInactivityTime
-	(JNIEnv *aEnv, jclass)
+	(JNIEnv *, jclass)
 {
 	User::ResetInactivityTime();
 	return 0;
