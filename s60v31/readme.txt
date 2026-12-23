@@ -37,7 +37,6 @@ B1D30: 5A -> 43
 see midiclien2dll for midi volume control wrapper sources
 
 
-sometines needs c2z4bin
 requires copying resources of 102033e6 from z to c
 take midp2runtimev3.dll from midp2runtimev3dll
 
